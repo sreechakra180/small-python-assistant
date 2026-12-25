@@ -1,0 +1,11 @@
+﻿venv/
+node_modules/
+.env
+dist/
+build/
+__pycache__/
+*.zip
+*.log
+.venv/
+*.db
+*.tmp
